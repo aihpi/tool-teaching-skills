@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aihpi-teaching",
+  "description": "Claude skills for teaching material from the KI-Servicezentrum Berlin-Brandenburg at HPI: plan and build slides, notebooks and workshops, add live quizzes, flashcards and narration.",
+  "owner": {
+    "name": "KI-Servicezentrum Berlin-Brandenburg",
+    "email": "KI-Servicezentrum@hpi.de"
+  },
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
+  "plugins": [
+    {
+      "name": "kisz-house-style",
+      "description": "HPI corporate design with the AISC Light slide template, grey-first figures, and writing rules. The teaching skills load these by name.",
+      "source": "./plugins/kisz-house-style",
+      "category": "house-style",
+      "keywords": ["design", "writing", "corporate-design", "figures", "style"]
+    },
+    {
+      "name": "kisz-teach",
+      "description": "Plan, draft and review learning material (content-creation), add PINGO live quizzes to lecture slides, turn lecture slides into Anki flashcard decks, and write slide narration in a speaker's voice.",
+      "source": "./plugins/kisz-teach",
+      "category": "teach",
+      "keywords": ["teaching", "workshop", "slides", "notebook", "quiz", "flashcards", "anki", "narration"]
+    }
+  ]
+}

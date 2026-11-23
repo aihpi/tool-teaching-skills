@@ -1,0 +1,6 @@
+{
+  "name": "kisz-house-style",
+  "description": "HPI corporate design, grey-first figures, and the KI-Servicezentrum writing rules. The other kisz plugins refer to these skills by name.",
+  "author": {"name": "KI-Servicezentrum Berlin-Brandenburg", "email": "KI-Servicezentrum@hpi.de"},
+  "keywords": ["design", "writing", "corporate-design", "figures"]
+}

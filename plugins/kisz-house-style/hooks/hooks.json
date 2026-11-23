@@ -1,0 +1,16 @@
+{
+  "description": "Reminds Claude at session start that prose follows kisz-writing and visuals follow hpi-corporate-design and figures-bw, and lists personal overlays in ~/.config/kisz/overlays.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/session_start.sh\" || true",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

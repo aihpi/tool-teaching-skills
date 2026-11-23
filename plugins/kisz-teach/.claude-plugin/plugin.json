@@ -1,0 +1,24 @@
+{
+  "name": "kisz-teach",
+  "description": "Plan, draft and review learning material: content-creation asks for the mode and routes to slides-creation, marimo-creation or workshop-creation, which build with the creator agent and review with the audience and presenter agents; add PINGO live quizzes to lecture slides; turn lecture slides into Anki flashcard decks; write slide narration in a speaker's voice and build the voice profile it needs.",
+  "author": {
+    "name": "KI-Servicezentrum Berlin-Brandenburg",
+    "email": "KI-Servicezentrum@hpi.de"
+  },
+  "keywords": [
+    "teaching",
+    "workshop",
+    "slides",
+    "notebook",
+    "quiz",
+    "flashcards",
+    "anki",
+    "narration",
+    "screencast",
+    "voice"
+  ],
+  "dependencies": [
+    "kisz-house-style",
+    "frontend-design@claude-plugins-official"
+  ]
+}
