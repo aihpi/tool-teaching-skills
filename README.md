@@ -87,7 +87,7 @@ Start with mode `no` or `lite` on a small deck, and move to `full` once you trus
 
 ## Issues and the project board
 
-`.github/workflows/add-issue-to-project.yml` adds every new issue to the [AIHPI project board](https://github.com/orgs/aihpi/projects/3). The repository is public, so it inherits the organization-level secret `ADD_ISSUE_TO_PROJECT` and needs no setup.
+The issue forms in `.github/ISSUE_TEMPLATE/` add every new issue to the [project board of this repository](https://github.com/orgs/aihpi/projects/25), under the account of the person who opens it. No workflow, token or secret is involved.
 
 ## License
 
